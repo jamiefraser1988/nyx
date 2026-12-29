@@ -46,7 +46,7 @@
   <header>
     <div class="brand"><span class="dot"></span><span>Nyx Sleep Pause</span></div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 3 June 2026</p>
+    <p class="updated">Last updated: 29 December 2026</p>
   </header>
 
   <p class="lead">Nyx Sleep Pause (&ldquo;Nyx&rdquo;, &ldquo;the app&rdquo;, &ldquo;we&rdquo;) is an Android and Wear OS app that automatically pauses your media when it detects you have fallen asleep. This policy explains what data the app handles, why, and your choices.</p>
@@ -64,7 +64,7 @@
   </div>
 
   <h2>What data Nyx handles</h2>
-  <p><strong>Health / body sensors (heart rate, on the watch).</strong> The Wear OS app reads heart-rate samples via Android Health Services to decide when you have likely fallen asleep. These samples are processed on the watch and are <strong>not transmitted off your devices</strong> and <strong>not stored by us</strong>. Only the resulting &ldquo;sleep event&rdquo; signal (a timestamp) is sent to your phone over the local Wearable Data Layer.</p>
+  <p><strong>Health / body sensors (heart rate, on the watch).</strong> The Wear OS app reads heart-rate samples, and whether you're taking steps, via Android Health Services to decide when you have likely fallen asleep. These samples are processed on the watch and are <strong>not transmitted off your devices</strong> and <strong>not stored by us</strong>. Only the resulting &ldquo;sleep event&rdquo; signal (a timestamp) is sent to your phone over the local Wearable Data Layer.</p>
   <p><strong>Media session information (on the phone).</strong> To pause what is playing, Nyx uses Android&rsquo;s notification-listener access to read active media sessions. It records the title and playback position of media it pauses (e.g. &ldquo;The Left Hand of Darkness &mdash; paused at 02:11&rdquo;) so it can show you a log. It does not read, store, or transmit the contents of your other notifications.</p>
   <p><strong>Account information (optional).</strong> If you sign in with Google (to connect Google Home), we receive a Google account identifier through Firebase Authentication. This is the only thing that leaves your device, and only if you choose to sign in. If you do not sign in, the app uses an anonymous identifier and nothing about you is sent anywhere.</p>
   <p><strong>Pause event log.</strong> A list of pause events (timestamp, app/source, media title) is stored <strong>locally on your device only</strong>. It is never uploaded, synced, or shared. Heart rate is <strong>not</strong> part of this log &mdash; it is read on the watch to detect sleep and immediately discarded, never stored.</p>
@@ -87,7 +87,7 @@
   <ul>
     <li><strong>Body sensors / heart rate (watch):</strong> detect sleep.</li>
     <li><strong>Notification access (phone):</strong> see and pause active media.</li>
-    <li><strong>Foreground service (media playback / health):</strong> keep pause + detection running reliably.</li>
+    <li><strong>Physical activity (watch):</strong> notice when you're moving, so Nyx knows you're awake. Used on the watch in the moment, never stored.</li>
     <li><strong>Set alarm:</strong> optional &ldquo;set a sleep timer&rdquo; smart action, only if you enable it.</li>
   </ul>
 
